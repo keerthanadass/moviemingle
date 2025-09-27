@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details | MediaVerse</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-white">
+    <!-- Matrix Rain Effect -->
+    <div class="matrix-rain"></div>
+    
+    <!-- Header Section -->
+    <header class="sticky top-0 z-40 header-glass">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+            <a href="/" class="flex items-center space-x-3 group">
+                <div class="relative logo-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-red-500 group-hover:text-red-400 transition-all duration-300 glow-red-strong logo-pulse" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 21h3V8l3 8h2l3-8v13h3V3h-2l-4 10L8 3H6v18z" fill="currentColor"/>
+                    </svg>
+                    <div class="absolute -top-1 -right-1 w-3 h-3 bg-red-400 rounded-full logo-notification"></div>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight text-glow-red">Moviemingle</h1>
+            </a>
+            <a href="/" class="btn-red-aesthetic px-4 py-2 rounded-full font-semibold transition-transform transform hover:scale-105 flex items-center space-x-2 text-white">
+                <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                <span>Back Home</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="detail-container" class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <!-- Detail content will be injected here -->
+        <div class="text-center">
+            <div class="flex items-center justify-center space-x-3">
+                 <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500 animate-spin pulse-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line><line x1="2" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="22" y2="12"></line><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line></svg>
+                <span class="text-xl font-medium text-glow-red">Loading Details...</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-black/80 border-t border-red-500/30 mt-16 py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-red-300">
+            <p>&copy; 2024 Moviemingle. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <script type="module" src="detail.js"></script>
+</body>
+</html>

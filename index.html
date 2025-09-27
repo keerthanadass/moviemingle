@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIEMINGLE - MINGLE WITH MOVIES</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-white">
+    <!-- Matrix Rain Effect -->
+    <div class="matrix-rain"></div>
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="fixed inset-0 bg-black flex items-center justify-center z-[200] welcome-container">
+        <div class="text-center welcome-content">
+            <div class="welcome-logo mb-8">
+                <div class="logo-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-20 h-20 text-red-500" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 21h3V8l3 8h2l3-8v13h3V3h-2l-4 10L8 3H6v18z" fill="currentColor"/>
+                    </svg>
+                </div>
+            </div>
+            <h1 class="welcome-title mb-4">Welcome to Moviemingle</h1>
+            <p class="welcome-subtitle mb-8" id="catchphrase">Where Cinema Meets Passion</p>
+            <div class="welcome-tagline mb-12">
+                <span class="tagline-text">Immerse yourself in the ultimate entertainment experience</span>
+            </div>
+            <div class="welcome-loading">
+                <div class="loading-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loader -->
+    <div id="loader" class="fixed inset-0 bg-black flex items-center justify-center z-[100]">
+        <div class="flex items-center space-x-3">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-500 animate-spin pulse-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="6"></line><line x1="12" y1="18" x2="12" y2="22"></line><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"></line><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"></line><line x1="2" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="22" y2="12"></line><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"></line><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"></line></svg>
+            <span class="text-xl font-medium text-orange-400">Loading Moviesmingle...</span>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="sticky top-0 z-40 header-glass">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+            <a href="/" class="flex items-center space-x-3 group">
+                <div class="relative logo-container">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-orange-500 group-hover:text-red-400 transition-all duration-300 glow-fire logo-pulse" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 21h3V8l3 8h2l3-8v13h3V3h-2l-4 10L8 3H6v18z" fill="currentColor"/>
+                </svg>
+                    <div class="absolute -top-1 -right-1 w-3 h-3 bg-orange-400 rounded-full logo-notification"></div>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight text-orange-400">Moviemingle</h1>
+            </a>
+            <div class="w-full max-w-xs">
+                <div class="relative">
+                    <input id="search-bar" type="text" placeholder="Search for movies or music..." class="w-full pl-10 pr-4 py-2 rounded-full bg-black/50 border border-orange-500/30 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500 transition-all glow-fire text-white placeholder-orange-300">
+                    <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                        <i data-lucide="search" class="w-5 h-5 text-orange-400"></i>
+                    </div>
+                    <!-- Search Suggestions Dropdown -->
+                    <div id="search-suggestions" class="absolute top-full left-0 right-0 mt-2 bg-black/90 border border-orange-500/30 rounded-xl shadow-2xl z-50 max-h-60 overflow-y-auto backdrop-blur-xl hidden">
+                        <!-- Suggestions will be populated here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fire and Ice Background Effects -->
+    <div class="smoky-background">
+        <div class="smoke-particle"></div>
+        <div class="smoke-particle"></div>
+        <div class="smoke-particle"></div>
+        <div class="smoke-particle"></div>
+        <div class="smoke-particle"></div>
+        <div class="smoke-particle"></div>
+        <div class="smoke-particle"></div>
+        <div class="smoke-particle"></div>
+    </div>
+    
+    <!-- Ice Particles -->
+    <div class="atmospheric-smoke">
+        <div class="ice-particle"></div>
+        <div class="ice-particle"></div>
+        <div class="ice-particle"></div>
+        <div class="ice-particle"></div>
+    </div>
+
+    <!-- Quantum Particles -->
+    <div class="quantum-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Atmospheric Smoke Effects -->
+    <div class="atmospheric-smoke">
+        <div class="smoke-wisp"></div>
+        <div class="smoke-wisp"></div>
+        <div class="smoke-wisp"></div>
+        <div class="smoke-wisp"></div>
+        <div class="smoke-wisp"></div>
+        <div class="smoke-wisp"></div>
+        <div class="smoke-wisp"></div>
+        <div class="smoke-wisp"></div>
+    </div>
+
+    <!-- Magical Sparkles -->
+    <div class="magical-sparkles">
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+    </div>
+
+    <!-- Mystical Orbs -->
+    <div class="mystical-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+        <div class="orb orb-5"></div>
+    </div>
+
+    <!-- Aurora Borealis Effect -->
+    <div class="aurora-borealis">
+        <div class="aurora-layer aurora-1"></div>
+        <div class="aurora-layer aurora-2"></div>
+        <div class="aurora-layer aurora-3"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="holographic-container">
+        
+        <!-- Holographic Hero Section -->
+        <section id="hero-section" class="holographic-hero">
+            <!-- Neural Interface Overlay -->
+            <div class="neural-interface">
+                <div class="data-stream"></div>
+                <div class="data-stream"></div>
+                <div class="data-stream"></div>
+            </div>
+            
+            <!-- Quantum Navigation -->
+            <div class="quantum-nav">
+                <button id="hero-prev" class="quantum-btn quantum-prev">
+                    <div class="quantum-arrow"></div>
+                </button>
+                <button id="hero-next" class="quantum-btn quantum-next">
+                    <div class="quantum-arrow"></div>
+                </button>
+            </div>
+            
+            <!-- Holographic Dots -->
+            <div id="hero-dots" class="holographic-dots">
+                <!-- Dots will be dynamically generated -->
+            </div>
+            
+            <!-- Dynamic hero content will be injected here -->
+        </section>
+
+        <!-- Neural Movies Section -->
+        <section id="movies-section" class="neural-section">
+            <div class="section-header">
+                <h2 class="neural-title">
+                    <span class="title-text">Featured Movies</span>
+                    <div class="title-glow"></div>
+                </h2>
+                <p class="neural-subtitle">Where every frame tells a story worth experiencing</p>
+            </div>
+            
+            <!-- Holographic Categories -->
+            <div id="movie-categories" class="holographic-categories">
+                <!-- Categories will be injected here -->
+            </div>
+            
+            <!-- Quantum Grid -->
+            <div id="movies-grid" class="quantum-grid">
+                <!-- Movie cards will be injected here -->
+            </div>
+        </section>
+
+        <!-- Neural Music Section -->
+        <section id="music-section" class="neural-section">
+            <div class="section-header">
+                <h2 class="neural-title">
+                    <span class="title-text">Sound Waves</span>
+                    <div class="title-glow"></div>
+                </h2>
+                <p class="neural-subtitle">Melodies that touch your soul and rhythms that move your heart</p>
+            </div>
+            
+            <!-- Holographic Categories -->
+            <div id="music-categories" class="holographic-categories">
+                <!-- Categories will be injected here -->
+            </div>
+            
+            <!-- Quantum Grid -->
+            <div id="music-grid" class="quantum-grid">
+                <!-- Music cards will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-black/80 border-t border-orange-500/30 mt-16 py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-orange-300">
+            <div class="flex items-center justify-center space-x-3 mb-4">
+                <div class="relative">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange-500 glow-fire" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 21h3V8l3 8h2l3-8v13h3V3h-2l-4 10L8 3H6v18z" fill="currentColor"/>
+                    </svg>
+                    <div class="absolute -top-1 -right-1 w-2 h-2 bg-orange-400 rounded-full animate-pulse"></div>
+                </div>
+                <h2 class="text-2xl font-bold text-white text-orange-400">Moviemingle</h2>
+            </div>
+            <p class="mb-6 max-w-md mx-auto">Your one-stop destination for the best in movies and music. Discover, stream, and enjoy.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="https://www.instagram.com/k.eerthanaa_?utm_source=ig_web_button_share_sheet&igsh=bGx3cG04OHRmYXI=" target="_blank" class="hover:text-orange-400 transition glow-fire"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                <a href="https://github.com/keerthanadass" target="_blank" class="hover:text-cyan-400 transition glow-ice"><i data-lucide="github" class="w-6 h-6"></i></a>
+                <a href="https://www.linkedin.com/in/keerthanadas-s-408021351/" target="_blank" class="hover:text-blue-400 transition glow-ice"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+            </div>
+            <p>&copy; 2025 Moviesmingle. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
+

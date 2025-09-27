@@ -1,0 +1,2007 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: 
+        radial-gradient(circle at 20% 20%, rgba(255, 45, 0, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(0, 180, 216, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(255, 107, 53, 0.08) 0%, transparent 70%),
+        linear-gradient(135deg, #0a0a0f 0%, #1a0a1f 30%, #0a0a2f 70%, #0a0a0f 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Smoky Background Effects */
+.smoky-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.8;
+}
+
+.smoke-particle {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255, 45, 0, 0.4) 0%, rgba(255, 107, 53, 0.2) 30%, transparent 70%);
+    border-radius: 50%;
+    animation: smokeFloat 15s linear infinite;
+    filter: blur(4px);
+    box-shadow: 0 0 50px rgba(255, 45, 0, 0.3);
+}
+
+.smoke-particle:nth-child(1) { 
+    left: 10%; animation-delay: 0s; animation-duration: 20s;
+}
+.smoke-particle:nth-child(2) { 
+    left: 30%; animation-delay: 3s; animation-duration: 18s;
+}
+.smoke-particle:nth-child(3) { 
+    left: 50%; animation-delay: 6s; animation-duration: 22s;
+}
+.smoke-particle:nth-child(4) { 
+    left: 70%; animation-delay: 9s; animation-duration: 16s;
+}
+.smoke-particle:nth-child(5) { 
+    left: 90%; animation-delay: 12s; animation-duration: 19s;
+}
+.smoke-particle:nth-child(6) { 
+    left: 20%; animation-delay: 2s; animation-duration: 25s;
+}
+.smoke-particle:nth-child(7) { 
+    left: 60%; animation-delay: 8s; animation-duration: 17s;
+}
+.smoke-particle:nth-child(8) { 
+    left: 80%; animation-delay: 15s; animation-duration: 21s;
+}
+
+/* Ice Particles */
+.ice-particle {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(0, 180, 216, 0.3) 0%, rgba(72, 202, 228, 0.15) 30%, transparent 70%);
+    border-radius: 50%;
+    animation: iceFloat 20s linear infinite;
+    filter: blur(3px);
+    box-shadow: 0 0 40px rgba(0, 180, 216, 0.2);
+}
+
+.ice-particle:nth-child(1) { 
+    left: 20%; animation-delay: 2s; animation-duration: 25s;
+}
+.ice-particle:nth-child(2) { 
+    left: 40%; animation-delay: 5s; animation-duration: 22s;
+}
+.ice-particle:nth-child(3) { 
+    left: 60%; animation-delay: 8s; animation-duration: 28s;
+}
+.ice-particle:nth-child(4) { 
+    left: 80%; animation-delay: 11s; animation-duration: 24s;
+}
+
+@keyframes smokeFloat {
+    0% {
+        transform: translateY(100vh) translateX(0) scale(0.5);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.3;
+    }
+    50% {
+        opacity: 0.6;
+        transform: translateY(50vh) translateX(50px) scale(1);
+    }
+    90% {
+        opacity: 0.2;
+    }
+    100% {
+        transform: translateY(-20vh) translateX(100px) scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes iceFloat {
+    0% {
+        transform: translateY(100vh) translateX(0) scale(0.3);
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 0.8;
+        transform: translateY(50vh) translateX(-30px) scale(1.2);
+    }
+    85% {
+        opacity: 0.4;
+    }
+    100% {
+        transform: translateY(-20vh) translateX(-60px) scale(1.8);
+        opacity: 0;
+    }
+}
+
+/* Enhanced Quantum Particles with Smoky Effects */
+.quantum-particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.quantum-particles .particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: radial-gradient(circle, #dc2626 0%, transparent 70%);
+    border-radius: 50%;
+    animation: quantumFloat 8s linear infinite;
+    box-shadow: 
+        0 0 10px #dc2626,
+        0 0 20px rgba(220, 38, 38, 0.5),
+        0 0 30px rgba(220, 38, 38, 0.3);
+    filter: blur(0.5px);
+}
+
+/* Additional Smoky Effects */
+.atmospheric-smoke {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 3;
+    opacity: 0.7;
+}
+
+.smoke-wisp {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(ellipse, rgba(220, 38, 38, 0.2) 0%, rgba(220, 38, 38, 0.1) 30%, transparent 70%);
+    border-radius: 50%;
+    animation: smokeWisp 25s linear infinite;
+    filter: blur(5px);
+    box-shadow: 0 0 80px rgba(220, 38, 38, 0.3);
+}
+
+.smoke-wisp:nth-child(1) { 
+    left: 5%; animation-delay: 0s; animation-duration: 30s;
+}
+.smoke-wisp:nth-child(2) { 
+    left: 25%; animation-delay: 5s; animation-duration: 35s;
+}
+.smoke-wisp:nth-child(3) { 
+    left: 45%; animation-delay: 10s; animation-duration: 28s;
+}
+.smoke-wisp:nth-child(4) { 
+    left: 65%; animation-delay: 15s; animation-duration: 32s;
+}
+.smoke-wisp:nth-child(5) { 
+    left: 85%; animation-delay: 20s; animation-duration: 26s;
+}
+.smoke-wisp:nth-child(6) { 
+    left: 15%; animation-delay: 3s; animation-duration: 33s;
+}
+.smoke-wisp:nth-child(7) { 
+    left: 55%; animation-delay: 12s; animation-duration: 29s;
+}
+.smoke-wisp:nth-child(8) { 
+    left: 75%; animation-delay: 18s; animation-duration: 31s;
+}
+
+@keyframes smokeWisp {
+    0% {
+        transform: translateY(100vh) translateX(0) scale(0.3) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.2;
+    }
+    50% {
+        opacity: 0.4;
+        transform: translateY(50vh) translateX(100px) scale(1) rotate(180deg);
+    }
+    90% {
+        opacity: 0.1;
+    }
+    100% {
+        transform: translateY(-10vh) translateX(200px) scale(1.5) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.quantum-particles .particle:nth-child(1) { 
+    left: 10%; animation-delay: 0s; animation-duration: 6s;
+}
+.quantum-particles .particle:nth-child(2) { 
+    left: 30%; animation-delay: 1s; animation-duration: 8s;
+}
+.quantum-particles .particle:nth-child(3) { 
+    left: 50%; animation-delay: 2s; animation-duration: 7s;
+}
+.quantum-particles .particle:nth-child(4) { 
+    left: 70%; animation-delay: 3s; animation-duration: 9s;
+}
+.quantum-particles .particle:nth-child(5) { 
+    left: 90%; animation-delay: 4s; animation-duration: 5s;
+}
+.quantum-particles .particle:nth-child(6) { 
+    left: 20%; animation-delay: 1.5s; animation-duration: 6.5s;
+}
+.quantum-particles .particle:nth-child(7) { 
+    left: 60%; animation-delay: 2.5s; animation-duration: 7.5s;
+}
+.quantum-particles .particle:nth-child(8) { 
+    left: 80%; animation-delay: 3.5s; animation-duration: 8.5s;
+}
+
+@keyframes quantumFloat {
+    0% {
+        transform: translateY(100vh) translateX(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px) translateX(100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Custom scrollbar for carousels */
+.carousel::-webkit-scrollbar {
+    height: 6px;
+}
+.carousel::-webkit-scrollbar-track {
+    background: #2d0000; /* dark red */
+    border-radius: 10px;
+}
+.carousel::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #dc2626, #991b1b); /* red gradient */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(220, 38, 38, 0.3);
+}
+.carousel::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, #ef4444, #dc2626);
+    box-shadow: 0 0 15px rgba(220, 38, 38, 0.5);
+}
+
+/* Fade-out effect for scrollable content */
+.scroll-fade {
+    -webkit-mask-image: linear-gradient(to right, black 95%, transparent 100%);
+    mask-image: linear-gradient(to right, black 95%, transparent 100%);
+}
+
+/* Custom animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+#loader {
+    transition: opacity 0.5s ease-out;
+}
+
+/* Fire and Ice Super Aesthetic Theme */
+:root {
+    /* Fire Colors */
+    --fire-red: #ff2d00;
+    --fire-orange: #ff6b35;
+    --fire-yellow: #ffd23f;
+    --fire-glow: #ff4500;
+    --fire-dark: #cc1a00;
+    
+    /* Ice Colors */
+    --ice-blue: #00b4d8;
+    --ice-cyan: #48cae4;
+    --ice-white: #ffffff;
+    --ice-glow: #00d4ff;
+    --ice-dark: #0077b6;
+    
+    /* Background Colors */
+    --dark-bg: #0a0a0f;
+    --dark-bg-secondary: #1a0a1f;
+    --dark-bg-tertiary: #2d0a2f;
+    --text-primary: #ffffff;
+    --text-secondary: #48cae4;
+    --text-muted: #ff6b35;
+    --border-fire: #ff2d00;
+    --border-ice: #00b4d8;
+    --glow-fire: rgba(255, 45, 0, 0.4);
+    --glow-ice: rgba(0, 180, 216, 0.4);
+    --glow-fire-strong: rgba(255, 45, 0, 0.8);
+    --glow-ice-strong: rgba(0, 180, 216, 0.8);
+}
+
+/* Fire and Ice glow effects */
+.glow-fire {
+    box-shadow: 0 0 20px var(--glow-fire);
+    transition: box-shadow 0.3s ease;
+}
+
+.glow-fire:hover {
+    box-shadow: 0 0 30px var(--glow-fire-strong);
+}
+
+.glow-ice {
+    box-shadow: 0 0 20px var(--glow-ice);
+    transition: box-shadow 0.3s ease;
+}
+
+.glow-ice:hover {
+    box-shadow: 0 0 30px var(--glow-ice-strong);
+}
+
+.glow-red-strong {
+    box-shadow: 0 0 40px var(--glow-red-strong);
+}
+
+/* Animated gradient backgrounds */
+.bg-red-gradient {
+    background: linear-gradient(135deg, #dc2626 0%, #991b1b 50%, #dc2626 100%);
+    background-size: 200% 200%;
+    animation: gradientShift 3s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Pulsing red effect */
+.pulse-red {
+    animation: pulseRed 2s ease-in-out infinite;
+}
+
+@keyframes pulseRed {
+    0%, 100% { 
+        box-shadow: 0 0 20px var(--glow-red);
+        transform: scale(1);
+    }
+    50% { 
+        box-shadow: 0 0 40px var(--glow-red-strong);
+        transform: scale(1.02);
+    }
+}
+
+/* Text glow effects */
+.text-glow-red {
+    text-shadow: 0 0 10px var(--glow-red);
+}
+
+.text-glow-red-strong {
+    text-shadow: 0 0 20px var(--glow-red-strong);
+}
+
+/* Custom button styles */
+.btn-red-aesthetic {
+    background: linear-gradient(45deg, var(--primary-red), var(--primary-red-dark));
+    border: 1px solid var(--border-red);
+    box-shadow: 0 4px 15px var(--glow-red);
+    transition: all 0.3s ease;
+}
+
+.btn-red-aesthetic:hover {
+    background: linear-gradient(45deg, var(--primary-red-light), var(--primary-red));
+    box-shadow: 0 6px 25px var(--glow-red-strong);
+    transform: translateY(-2px);
+}
+
+/* Card hover effects */
+.card-red-aesthetic {
+    background: linear-gradient(135deg, var(--dark-bg-secondary) 0%, var(--dark-bg-tertiary) 100%);
+    border: 1px solid var(--border-red);
+    transition: all 0.3s ease;
+}
+
+.card-red-aesthetic:hover {
+    border-color: var(--primary-red-light);
+    box-shadow: 0 10px 30px var(--glow-red);
+    transform: translateY(-5px);
+}
+
+/* Header glassmorphism effect */
+.header-glass {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border-red);
+    box-shadow: 0 4px 20px var(--glow-red);
+}
+
+/* Super aesthetic background patterns */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(220, 38, 38, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(220, 38, 38, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(220, 38, 38, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Floating particles effect */
+.particle {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: var(--primary-red);
+    border-radius: 50%;
+    animation: float 6s ease-in-out infinite;
+    opacity: 0.6;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.6; }
+    50% { transform: translateY(-20px) rotate(180deg); opacity: 1; }
+}
+
+/* Enhanced card hover effects */
+.card-red-aesthetic::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(220, 38, 38, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.card-red-aesthetic:hover::before {
+    opacity: 1;
+}
+
+/* Neon text effect */
+.neon-text {
+    color: var(--primary-red);
+    text-shadow: 
+        0 0 5px var(--primary-red),
+        0 0 10px var(--primary-red),
+        0 0 15px var(--primary-red),
+        0 0 20px var(--primary-red);
+    animation: neonFlicker 2s ease-in-out infinite alternate;
+}
+
+@keyframes neonFlicker {
+    0%, 18%, 22%, 25%, 53%, 57%, 100% {
+        text-shadow: 
+            0 0 5px var(--primary-red),
+            0 0 10px var(--primary-red),
+            0 0 15px var(--primary-red),
+            0 0 20px var(--primary-red);
+    }
+    20%, 24%, 55% {
+        text-shadow: none;
+    }
+}
+
+/* Matrix-style rain effect */
+.matrix-rain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.matrix-rain::before {
+    content: '';
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(transparent, rgba(220, 38, 38, 0.1), transparent);
+    animation: matrixFall 10s linear infinite;
+}
+
+@keyframes matrixFall {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100vh); }
+}
+
+/* Welcome Screen Animations */
+.welcome-container {
+    background: linear-gradient(135deg, #000000 0%, #1a0000 50%, #000000 100%);
+    overflow: hidden;
+    cursor: pointer; /* Indicate it's clickable */
+}
+
+.welcome-content {
+    animation: welcomeFadeIn 2s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes welcomeFadeIn {
+    0% { 
+        opacity: 0; 
+        transform: translateY(50px) scale(0.8); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0) scale(1); 
+    }
+}
+
+.welcome-logo {
+    animation: logoFloat 3s ease-in-out infinite;
+}
+
+.logo-circle {
+    width: 120px;
+    height: 120px;
+    border: 3px solid var(--primary-red);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    position: relative;
+    animation: logoGlow 2s ease-in-out infinite alternate;
+    box-shadow: 
+        0 0 20px var(--glow-red),
+        0 0 40px var(--glow-red),
+        inset 0 0 20px rgba(220, 38, 38, 0.1);
+}
+
+.logo-circle::before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    border: 2px solid var(--primary-red);
+    border-radius: 50%;
+    animation: logoRotate 4s linear infinite;
+    opacity: 0.5;
+}
+
+.logo-circle::after {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: -10px;
+    bottom: -10px;
+    border: 1px solid var(--primary-red);
+    border-radius: 50%;
+    animation: logoRotate 6s linear infinite reverse;
+    opacity: 0.3;
+}
+
+@keyframes logoFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes logoGlow {
+    0% { 
+        box-shadow: 
+            0 0 20px var(--glow-red),
+            0 0 40px var(--glow-red),
+            inset 0 0 20px rgba(220, 38, 38, 0.1);
+    }
+    100% { 
+        box-shadow: 
+            0 0 30px var(--glow-red-strong),
+            0 0 60px var(--glow-red-strong),
+            inset 0 0 30px rgba(220, 38, 38, 0.2);
+    }
+}
+
+@keyframes logoRotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.welcome-title {
+    font-size: 4rem;
+    font-weight: 900;
+    background: linear-gradient(45deg, #ffffff, #dc2626, #ffffff);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: titleGradient 3s ease infinite, titleGlow 2s ease-in-out infinite alternate;
+    text-shadow: 0 0 30px var(--glow-red-strong);
+    letter-spacing: 0.1em;
+}
+
+@keyframes titleGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes titleGlow {
+    0% { 
+        text-shadow: 0 0 30px var(--glow-red-strong);
+        transform: scale(1);
+    }
+    100% { 
+        text-shadow: 0 0 50px var(--glow-red-strong), 0 0 80px var(--glow-red-strong);
+        transform: scale(1.02);
+    }
+}
+
+.welcome-subtitle {
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+    animation: subtitleSlide 1.5s ease-out 0.5s both;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+
+@keyframes subtitleSlide {
+    0% { 
+        opacity: 0; 
+        transform: translateX(-50px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateX(0); 
+    }
+}
+
+.welcome-tagline {
+    animation: taglineFade 1.5s ease-out 1s both;
+}
+
+.tagline-text {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    font-style: italic;
+    position: relative;
+    display: inline-block;
+}
+
+.tagline-text::before,
+.tagline-text::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 30px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--primary-red), transparent);
+}
+
+.tagline-text::before {
+    left: -40px;
+    animation: lineExpand 2s ease-out 1.5s both;
+}
+
+.tagline-text::after {
+    right: -40px;
+    animation: lineExpand 2s ease-out 1.5s both;
+}
+
+@keyframes taglineFade {
+    0% { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+@keyframes lineExpand {
+    0% { width: 0; opacity: 0; }
+    100% { width: 30px; opacity: 1; }
+}
+
+.welcome-loading {
+    animation: loadingFade 1s ease-out 2s both;
+}
+
+.loading-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.loading-dots span {
+    width: 12px;
+    height: 12px;
+    background: var(--primary-red);
+    border-radius: 50%;
+    animation: dotBounce 1.4s ease-in-out infinite both;
+    box-shadow: 0 0 10px var(--glow-red);
+}
+
+.loading-dots span:nth-child(1) { animation-delay: -0.32s; }
+.loading-dots span:nth-child(2) { animation-delay: -0.16s; }
+.loading-dots span:nth-child(3) { animation-delay: 0s; }
+
+@keyframes dotBounce {
+    0%, 80%, 100% { 
+        transform: scale(0.8);
+        opacity: 0.5;
+    }
+    40% { 
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+
+@keyframes loadingFade {
+    0% { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* Welcome screen exit animation */
+.welcome-exit {
+    animation: welcomeExit 1s ease-in forwards;
+}
+
+@keyframes welcomeExit {
+    0% { 
+        opacity: 1; 
+        transform: scale(1); 
+    }
+    100% { 
+        opacity: 0; 
+        transform: scale(0.8); 
+    }
+}
+
+/* Floating particles for welcome screen */
+.welcome-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.welcome-particle {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: var(--primary-red);
+    border-radius: 50%;
+    animation: welcomeFloat 8s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes welcomeFloat {
+    0% {
+        transform: translateY(100vh) translateX(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.7;
+    }
+    90% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(-100px) translateX(100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Hero Slide Transitions */
+.hero-slide {
+    transition: all 0.8s ease-in-out;
+    animation: heroSlideIn 0.8s ease-out;
+}
+
+@keyframes heroSlideIn {
+    0% {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Hero indicators */
+.hero-indicator {
+    transition: all 0.3s ease;
+}
+
+.hero-indicator.active {
+    background-color: var(--primary-red);
+    box-shadow: 0 0 10px var(--glow-red);
+}
+
+.hero-indicator.inactive {
+    background-color: rgba(220, 38, 38, 0.3);
+}
+
+/* Enhanced Logo Styles */
+.logo-container {
+    position: relative;
+    display: inline-block;
+}
+
+.logo-pulse {
+    animation: logoPulse 2s ease-in-out infinite;
+}
+
+@keyframes logoPulse {
+    0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 10px var(--glow-red));
+    }
+    50% {
+        transform: scale(1.05);
+        filter: drop-shadow(0 0 20px var(--glow-red-strong));
+    }
+}
+
+.logo-notification {
+    animation: notificationPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes notificationPulse {
+    0%, 100% {
+        opacity: 0.6;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* Logo hover effects */
+.logo-container:hover .logo-pulse {
+    animation-duration: 0.5s;
+}
+
+.logo-container:hover .logo-notification {
+    animation-duration: 0.3s;
+}
+
+/* Hero Navigation Controls */
+.hero-controls {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1rem;
+    z-index: 20;
+    pointer-events: none;
+}
+
+.hero-nav-btn {
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid var(--primary-red);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-red);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    pointer-events: auto;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px var(--glow-red);
+}
+
+.hero-nav-btn:hover {
+    background: var(--primary-red);
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 6px 25px var(--glow-red-strong);
+}
+
+.hero-nav-btn:active {
+    transform: scale(0.95);
+}
+
+.hero-nav-left {
+    left: 1rem;
+}
+
+.hero-nav-right {
+    right: 1rem;
+}
+
+/* Hero Dots Navigation */
+.hero-dots-container {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0.5rem;
+    z-index: 20;
+}
+
+.hero-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.hero-dot:hover {
+    background: var(--primary-red);
+    transform: scale(1.2);
+    box-shadow: 0 0 15px var(--glow-red);
+}
+
+.hero-dot.active {
+    background: var(--primary-red);
+    border-color: white;
+    box-shadow: 0 0 20px var(--glow-red-strong);
+    transform: scale(1.3);
+}
+
+/* Hero Slide Container */
+.hero-slide-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    height: 64vh; /* Increased height for better visibility */
+    min-height: 400px;
+    max-height: 600px;
+}
+
+.hero-slides-wrapper {
+    display: flex;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+}
+
+.hero-slide {
+    min-width: 100%;
+    position: relative;
+    transition: all 0.8s ease-in-out;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 2rem;
+}
+
+/* Touch/Swipe Support */
+.hero-slide-container.touch-panning {
+    cursor: grabbing;
+}
+
+.hero-slide-container.touch-panning .hero-slides-wrapper {
+    transition: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero-slide-container {
+        height: 50vh;
+        min-height: 300px;
+        max-height: 400px;
+    }
+    
+    .hero-slide {
+        padding: 1.5rem;
+    }
+    
+    .hero-slide h2 {
+        font-size: 2.5rem;
+        line-height: 1.1;
+    }
+    
+    .hero-slide p {
+        font-size: 1rem;
+        max-width: 100%;
+    }
+    
+    .hero-nav-btn {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .hero-nav-left {
+        left: 0.5rem;
+    }
+    
+    .hero-nav-right {
+        right: 0.5rem;
+    }
+    
+    .hero-dots-container {
+        bottom: 0.5rem;
+    }
+    
+    .hero-dot {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-slide-container {
+        height: 45vh;
+        min-height: 250px;
+    }
+    
+    .hero-slide {
+        padding: 1rem;
+    }
+    
+    .hero-slide h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-slide p {
+        font-size: 0.9rem;
+    }
+}
+
+/* REVOLUTIONARY HOLOGRAPHIC UI */
+
+/* Holographic Container */
+.holographic-container {
+    position: relative;
+    z-index: 10;
+    padding: 2rem;
+    backdrop-filter: blur(20px);
+}
+
+/* Neural Interface */
+.neural-interface {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.data-stream {
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent, #dc2626, transparent);
+    animation: dataFlow 3s linear infinite;
+}
+
+.data-stream:nth-child(1) {
+    left: 20%;
+    animation-delay: 0s;
+}
+
+.data-stream:nth-child(2) {
+    left: 50%;
+    animation-delay: 1s;
+}
+
+.data-stream:nth-child(3) {
+    left: 80%;
+    animation-delay: 2s;
+}
+
+@keyframes dataFlow {
+    0% { opacity: 0; transform: translateY(-100%); }
+    50% { opacity: 1; }
+    100% { opacity: 0; transform: translateY(100%); }
+}
+
+/* Holographic Hero */
+.holographic-hero {
+    position: relative;
+    height: 70vh;
+    min-height: 500px;
+    border-radius: 2rem;
+    overflow: hidden;
+    margin-bottom: 4rem;
+    background: 
+        linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(26,0,0,0.8) 50%, rgba(0,0,0,0.9) 100%),
+        radial-gradient(circle at center, rgba(220,38,38,0.1) 0%, transparent 70%);
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    box-shadow: 
+        0 0 50px rgba(220, 38, 38, 0.2),
+        inset 0 0 50px rgba(220, 38, 38, 0.1);
+}
+
+/* Quantum Navigation */
+.quantum-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2rem;
+    z-index: 20;
+}
+
+.quantum-btn {
+    width: 60px;
+    height: 60px;
+    border: none;
+    background: 
+        radial-gradient(circle, rgba(220, 38, 38, 0.2) 0%, transparent 70%),
+        linear-gradient(45deg, rgba(0,0,0,0.8), rgba(26,0,0,0.6));
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(20px);
+    border: 2px solid rgba(220, 38, 38, 0.5);
+}
+
+.quantum-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 
+        0 0 30px rgba(220, 38, 38, 0.6),
+        inset 0 0 20px rgba(220, 38, 38, 0.2);
+}
+
+.quantum-arrow {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #dc2626;
+    border-bottom: none;
+    border-right: none;
+    transform: rotate(45deg);
+    margin: auto;
+    position: relative;
+    animation: quantumPulse 2s ease-in-out infinite;
+}
+
+.quantum-prev .quantum-arrow {
+    transform: rotate(225deg);
+}
+
+@keyframes quantumPulse {
+    0%, 100% { opacity: 0.6; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Holographic Dots */
+.holographic-dots {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 1rem;
+    z-index: 20;
+}
+
+.holographic-dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: rgba(220, 38, 38, 0.3);
+    border: 2px solid rgba(220, 38, 38, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    backdrop-filter: blur(10px);
+}
+
+.holographic-dot:hover {
+    background: rgba(220, 38, 38, 0.6);
+    transform: scale(1.3);
+    box-shadow: 0 0 20px rgba(220, 38, 38, 0.8);
+}
+
+.holographic-dot.active {
+    background: #dc2626;
+    box-shadow: 
+        0 0 25px rgba(220, 38, 38, 1),
+        inset 0 0 10px rgba(255, 255, 255, 0.3);
+    transform: scale(1.4);
+}
+
+/* Neural Sections */
+.neural-section {
+    margin-bottom: 6rem;
+    position: relative;
+    padding: 3rem;
+    background: 
+        linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(26,0,0,0.5) 50%, rgba(0,0,0,0.7) 100%);
+    border-radius: 2rem;
+    border: 1px solid rgba(220, 38, 38, 0.2);
+    backdrop-filter: blur(20px);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.neural-title {
+    position: relative;
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    background: linear-gradient(45deg, #ffffff, #dc2626, #ffffff);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: titleFlow 4s ease infinite;
+}
+
+.title-glow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent, rgba(220, 38, 38, 0.3), transparent);
+    border-radius: 10px;
+    animation: glowSweep 3s ease-in-out infinite;
+    z-index: -1;
+}
+
+@keyframes titleFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes glowSweep {
+    0%, 100% { opacity: 0; transform: translateX(-100%); }
+    50% { opacity: 1; transform: translateX(100%); }
+}
+
+.neural-subtitle {
+    font-size: 1.2rem;
+    color: rgba(220, 38, 38, 0.8);
+    font-weight: 300;
+    letter-spacing: 0.1em;
+}
+
+/* Holographic Categories */
+.holographic-categories {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.holographic-category {
+    padding: 0.8rem 2rem;
+    background: 
+        linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(26,0,0,0.6) 100%);
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    border-radius: 2rem;
+    color: rgba(220, 38, 38, 0.9);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(20px);
+    position: relative;
+    overflow: hidden;
+}
+
+.holographic-category::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(220, 38, 38, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.holographic-category:hover::before {
+    left: 100%;
+}
+
+.holographic-category:hover {
+    background: 
+        linear-gradient(135deg, rgba(220, 38, 38, 0.2) 0%, rgba(26,0,0,0.8) 100%);
+    border-color: rgba(220, 38, 38, 0.6);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(220, 38, 38, 0.3);
+}
+
+.holographic-category.active {
+    background: 
+        linear-gradient(135deg, rgba(220, 38, 38, 0.3) 0%, rgba(26,0,0,0.9) 100%);
+    border-color: #dc2626;
+    color: #ffffff;
+    box-shadow: 0 0 25px rgba(220, 38, 38, 0.5);
+}
+
+/* Quantum Grid */
+.quantum-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    position: relative;
+}
+
+.quantum-card {
+    position: relative;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    background: 
+        linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(26,10,15,0.6) 50%, rgba(10,10,31,0.6) 100%);
+    border: 1px solid rgba(255, 45, 0, 0.3);
+    transition: all 0.4s ease;
+    backdrop-filter: blur(20px);
+    cursor: pointer;
+}
+
+.quantum-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(255, 45, 0, 0.1), rgba(0, 180, 216, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.quantum-card:hover::before {
+    opacity: 1;
+}
+
+.quantum-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: rgba(255, 45, 0, 0.6);
+    box-shadow: 
+        0 20px 40px rgba(255, 45, 0, 0.3),
+        0 10px 20px rgba(0, 180, 216, 0.2),
+        inset 0 0 20px rgba(255, 45, 0, 0.1);
+}
+
+.quantum-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.quantum-card:hover img {
+    transform: scale(1.1);
+}
+
+.quantum-card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    padding: 1.5rem;
+    z-index: 2;
+}
+
+.quantum-card-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 10px rgba(255, 45, 0, 0.5);
+}
+
+.quantum-card-subtitle {
+    font-size: 0.9rem;
+    color: rgba(0, 180, 216, 0.8);
+    font-weight: 400;
+}
+
+/* Holographic Slides */
+.holographic-slides-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 2rem;
+    height: 70vh;
+    min-height: 500px;
+    max-height: 700px;
+    background: 
+        linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(26,0,0,0.8) 50%, rgba(0,0,0,0.9) 100%);
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    box-shadow: 
+        0 0 50px rgba(220, 38, 38, 0.2),
+        inset 0 0 50px rgba(220, 38, 38, 0.1);
+}
+
+.holographic-slides-wrapper {
+    display: flex;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+}
+
+.holographic-slide {
+    min-width: 100%;
+    position: relative;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 3rem;
+    border-radius: 2rem;
+    overflow: hidden;
+}
+
+.holographic-slide::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 20%, rgba(220, 38, 38, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(220, 38, 38, 0.1) 0%, transparent 50%);
+    animation: slideAtmosphere 8s ease-in-out infinite;
+    z-index: 1;
+}
+
+@keyframes slideAtmosphere {
+    0%, 100% { 
+        opacity: 0.3;
+        transform: scale(1) rotate(0deg);
+    }
+    50% { 
+        opacity: 0.6;
+        transform: scale(1.1) rotate(2deg);
+    }
+}
+
+.neural-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.neural-overlay .data-stream {
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent, #dc2626, transparent);
+    animation: dataFlow 3s linear infinite;
+}
+
+.neural-overlay .data-stream:nth-child(1) {
+    left: 20%;
+    animation-delay: 0s;
+}
+
+.neural-overlay .data-stream:nth-child(2) {
+    left: 50%;
+    animation-delay: 1s;
+}
+
+.neural-overlay .data-stream:nth-child(3) {
+    left: 80%;
+    animation-delay: 2s;
+}
+
+.holographic-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+.holographic-title {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    color: #ffffff;
+    text-shadow: 
+        0 0 20px rgba(255, 45, 0, 0.8),
+        0 0 40px rgba(255, 107, 53, 0.6),
+        0 0 60px rgba(0, 180, 216, 0.4),
+        2px 2px 4px rgba(0, 0, 0, 0.8);
+    animation: titleGlow 3s ease-in-out infinite;
+    position: relative;
+}
+
+.holographic-title::before {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(45deg, #ff2d00, #ff6b35, #00b4d8, #48cae4, #ff2d00);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: titleFlow 4s ease infinite;
+    z-index: -1;
+}
+
+@keyframes titleGlow {
+    0%, 100% { 
+        text-shadow: 
+            0 0 20px rgba(255, 45, 0, 0.8),
+            0 0 40px rgba(255, 107, 53, 0.6),
+            0 0 60px rgba(0, 180, 216, 0.4),
+            2px 2px 4px rgba(0, 0, 0, 0.8);
+    }
+    50% { 
+        text-shadow: 
+            0 0 30px rgba(255, 45, 0, 1),
+            0 0 60px rgba(255, 107, 53, 0.8),
+            0 0 90px rgba(0, 180, 216, 0.6),
+            2px 2px 4px rgba(0, 0, 0, 0.8);
+    }
+}
+
+.holographic-description {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    line-height: 1.6;
+    font-weight: 400;
+    text-shadow: 
+        0 0 10px rgba(220, 38, 38, 0.6),
+        0 0 20px rgba(220, 38, 38, 0.4),
+        1px 1px 2px rgba(0, 0, 0, 0.8);
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(26, 0, 0, 0.5));
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.quantum-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 1rem 2.5rem;
+    background: 
+        linear-gradient(135deg, rgba(220, 38, 38, 0.2) 0%, rgba(26,0,0,0.8) 100%);
+    border: 2px solid rgba(220, 38, 38, 0.5);
+    border-radius: 3rem;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(20px);
+}
+
+.quantum-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 
+        0 20px 40px rgba(220, 38, 38, 0.4),
+        inset 0 0 20px rgba(220, 38, 38, 0.2);
+    border-color: #dc2626;
+}
+
+.button-glow {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(220, 38, 38, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.quantum-button:hover .button-glow {
+    left: 100%;
+}
+
+/* Responsive Design for Holographic UI */
+@media (max-width: 768px) {
+    .holographic-slides-container {
+        height: 50vh;
+        min-height: 300px;
+    }
+    
+    .holographic-slide {
+        padding: 2rem;
+    }
+    
+    .holographic-title {
+        font-size: 2.5rem;
+    }
+    
+    .holographic-description {
+        font-size: 1rem;
+    }
+    
+    .neural-title {
+        font-size: 2rem;
+    }
+    
+    .quantum-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .holographic-slides-container {
+        height: 40vh;
+        min-height: 250px;
+    }
+    
+    .holographic-slide {
+        padding: 1.5rem;
+    }
+    
+    .holographic-title {
+        font-size: 2rem;
+    }
+    
+    .holographic-description {
+        font-size: 0.9rem;
+    }
+    
+    .neural-title {
+        font-size: 1.5rem;
+    }
+    
+    .quantum-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 0.8rem;
+    }
+}
+
+/* ✨ MAGICAL EFFECTS ✨ */
+
+/* Magical Sparkles */
+.magical-sparkles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 4;
+    opacity: 0.8;
+}
+
+.sparkle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: radial-gradient(circle, #ffffff 0%, #dc2626 50%, transparent 100%);
+    border-radius: 50%;
+    animation: sparkleFloat 6s linear infinite;
+    box-shadow: 0 0 10px #ffffff, 0 0 20px #dc2626;
+}
+
+.sparkle:nth-child(1) { left: 10%; animation-delay: 0s; animation-duration: 8s; }
+.sparkle:nth-child(2) { left: 20%; animation-delay: 1s; animation-duration: 6s; }
+.sparkle:nth-child(3) { left: 30%; animation-delay: 2s; animation-duration: 7s; }
+.sparkle:nth-child(4) { left: 40%; animation-delay: 3s; animation-duration: 9s; }
+.sparkle:nth-child(5) { left: 50%; animation-delay: 4s; animation-duration: 5s; }
+.sparkle:nth-child(6) { left: 60%; animation-delay: 5s; animation-duration: 8s; }
+.sparkle:nth-child(7) { left: 70%; animation-delay: 6s; animation-duration: 6s; }
+.sparkle:nth-child(8) { left: 80%; animation-delay: 7s; animation-duration: 7s; }
+.sparkle:nth-child(9) { left: 90%; animation-delay: 8s; animation-duration: 9s; }
+.sparkle:nth-child(10) { left: 15%; animation-delay: 9s; animation-duration: 6s; }
+.sparkle:nth-child(11) { left: 75%; animation-delay: 10s; animation-duration: 8s; }
+.sparkle:nth-child(12) { left: 85%; animation-delay: 11s; animation-duration: 7s; }
+
+@keyframes sparkleFloat {
+    0% {
+        transform: translateY(100vh) translateX(0) scale(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+        transform: translateY(90vh) translateX(10px) scale(1) rotate(45deg);
+    }
+    50% {
+        opacity: 0.8;
+        transform: translateY(50vh) translateX(50px) scale(1.2) rotate(180deg);
+    }
+    90% {
+        opacity: 0.3;
+        transform: translateY(10vh) translateX(100px) scale(0.8) rotate(315deg);
+    }
+    100% {
+        transform: translateY(-10vh) translateX(150px) scale(0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Mystical Orbs */
+.mystical-orbs {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 3;
+    opacity: 0.6;
+}
+
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(220, 38, 38, 0.3) 0%, rgba(220, 38, 38, 0.1) 50%, transparent 100%);
+    animation: orbFloat 15s linear infinite;
+    filter: blur(1px);
+}
+
+.orb-1 {
+    width: 80px;
+    height: 80px;
+    left: 10%;
+    animation-delay: 0s;
+    animation-duration: 20s;
+}
+
+.orb-2 {
+    width: 120px;
+    height: 120px;
+    left: 30%;
+    animation-delay: 5s;
+    animation-duration: 25s;
+}
+
+.orb-3 {
+    width: 60px;
+    height: 60px;
+    left: 50%;
+    animation-delay: 10s;
+    animation-duration: 18s;
+}
+
+.orb-4 {
+    width: 100px;
+    height: 100px;
+    left: 70%;
+    animation-delay: 15s;
+    animation-duration: 22s;
+}
+
+.orb-5 {
+    width: 90px;
+    height: 90px;
+    left: 90%;
+    animation-delay: 20s;
+    animation-duration: 16s;
+}
+
+@keyframes orbFloat {
+    0% {
+        transform: translateY(100vh) translateX(0) scale(0.5) rotate(0deg);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.6;
+        transform: translateY(80vh) translateX(30px) scale(1) rotate(72deg);
+    }
+    50% {
+        opacity: 0.8;
+        transform: translateY(50vh) translateX(60px) scale(1.2) rotate(180deg);
+    }
+    80% {
+        opacity: 0.4;
+        transform: translateY(20vh) translateX(90px) scale(0.8) rotate(288deg);
+    }
+    100% {
+        transform: translateY(-20vh) translateX(120px) scale(0.3) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Aurora Borealis Effect */
+.aurora-borealis {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.4;
+}
+
+.aurora-layer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, transparent, rgba(220, 38, 38, 0.1), transparent);
+    animation: auroraWave 12s ease-in-out infinite;
+}
+
+.aurora-1 {
+    background: linear-gradient(45deg, transparent, rgba(220, 38, 38, 0.1), transparent);
+    animation-delay: 0s;
+    animation-duration: 15s;
+}
+
+.aurora-2 {
+    background: linear-gradient(135deg, transparent, rgba(220, 38, 38, 0.08), transparent);
+    animation-delay: 5s;
+    animation-duration: 18s;
+}
+
+.aurora-3 {
+    background: linear-gradient(225deg, transparent, rgba(220, 38, 38, 0.06), transparent);
+    animation-delay: 10s;
+    animation-duration: 12s;
+}
+
+@keyframes auroraWave {
+    0%, 100% {
+        transform: translateX(-100%) skewX(0deg);
+        opacity: 0.2;
+    }
+    25% {
+        transform: translateX(-50%) skewX(5deg);
+        opacity: 0.4;
+    }
+    50% {
+        transform: translateX(0%) skewX(0deg);
+        opacity: 0.6;
+    }
+    75% {
+        transform: translateX(50%) skewX(-5deg);
+        opacity: 0.4;
+    }
+}
+
+/* Magical Hover Effects */
+.quantum-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 
+        0 25px 50px rgba(220, 38, 38, 0.4),
+        inset 0 0 30px rgba(220, 38, 38, 0.2),
+        0 0 60px rgba(220, 38, 38, 0.3);
+}
+
+.quantum-card:hover::before {
+    opacity: 1;
+    background: linear-gradient(45deg, transparent, rgba(220, 38, 38, 0.2), transparent);
+    animation: magicalSweep 2s ease-in-out infinite;
+}
+
+@keyframes magicalSweep {
+    0% { transform: translateX(-100%) skewX(0deg); }
+    50% { transform: translateX(0%) skewX(5deg); }
+    100% { transform: translateX(100%) skewX(0deg); }
+}
+
+/* Magical Text Effects */
+.neural-title:hover {
+    animation: titleMagic 2s ease-in-out infinite;
+}
+
+@keyframes titleMagic {
+    0%, 100% { 
+        text-shadow: 
+            0 0 20px rgba(220, 38, 38, 0.8),
+            0 0 40px rgba(220, 38, 38, 0.6),
+            0 0 60px rgba(220, 38, 38, 0.4);
+    }
+    50% { 
+        text-shadow: 
+            0 0 30px rgba(220, 38, 38, 1),
+            0 0 60px rgba(220, 38, 38, 0.8),
+            0 0 90px rgba(220, 38, 38, 0.6),
+            0 0 120px rgba(220, 38, 38, 0.4);
+    }
+}
+
+/* Magical Button Effects */
+.quantum-button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 
+        0 25px 50px rgba(220, 38, 38, 0.5),
+        inset 0 0 30px rgba(220, 38, 38, 0.3),
+        0 0 60px rgba(220, 38, 38, 0.4);
+    animation: buttonMagic 1.5s ease-in-out infinite;
+}
+
+@keyframes buttonMagic {
+    0%, 100% { 
+        box-shadow: 
+            0 25px 50px rgba(220, 38, 38, 0.5),
+            inset 0 0 30px rgba(220, 38, 38, 0.3),
+            0 0 60px rgba(220, 38, 38, 0.4);
+    }
+    50% { 
+        box-shadow: 
+            0 30px 60px rgba(220, 38, 38, 0.7),
+            inset 0 0 40px rgba(220, 38, 38, 0.5),
+            0 0 80px rgba(220, 38, 38, 0.6);
+    }
+}
+
+/* Click Sparkles */
+.click-sparkle {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle, #ffffff 0%, #dc2626 50%, transparent 100%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1000;
+    animation: clickSparkle 1s ease-out forwards;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes clickSparkle {
+    0% {
+        transform: translate(-50%, -50%) scale(0) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.5) rotate(180deg);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(3) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Magical Glow Animation */
+@keyframes magicalGlow {
+    0%, 100% {
+        box-shadow: 
+            0 0 20px rgba(220, 38, 38, 0.3),
+            0 0 40px rgba(220, 38, 38, 0.2),
+            0 0 60px rgba(220, 38, 38, 0.1);
+    }
+    50% {
+        box-shadow: 
+            0 0 30px rgba(220, 38, 38, 0.5),
+            0 0 60px rgba(220, 38, 38, 0.3),
+            0 0 90px rgba(220, 38, 38, 0.2);
+    }
+}
